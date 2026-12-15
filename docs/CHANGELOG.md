@@ -3,6 +3,11 @@
 
 All notable changes to SHIP Interactive Tools will be documented in this file.
 
+## December 14, 2027
+
+### Changed
+- Corrected permissions list for Sub-State Staff to show they cannot access configurations menu
+
 ## September 24, 2026
 
 ### Changed
